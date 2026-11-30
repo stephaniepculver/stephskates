@@ -573,11 +573,17 @@ footer .footer-nav a { font-size: 0.82rem; }
   line-height: 1.65;
 }
 
+/* --- 2-COL SERVICES GRID (responsive, overrides inline style) --- */
+.services-grid-2col {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 /* --- RESPONSIVE --- */
 @media (max-width: 640px) {
   .nav-links { display: none; }
   .interest-form { padding: 28px 20px; }
   .services-grid { grid-template-columns: 1fr; }
+  .services-grid-2col { grid-template-columns: 1fr; }
   .why-grid { grid-template-columns: 1fr; }
   .credentials-photo-grid { grid-template-columns: 1fr; }
 }
