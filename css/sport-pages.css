@@ -107,8 +107,9 @@ nav {
   line-height: 1.15;
   max-width: 760px;
   margin: 0 auto 24px;
+  color: var(--white);
 }
-.hero h1 em { font-style: italic; color: var(--lagoon-blue); }
+.hero h1 em { font-style: italic; color: var(--white); }
 .hero-sub {
   font-size: 1.1rem;
   color: rgba(255,255,255,0.72);
@@ -525,9 +526,8 @@ footer .footer-nav a { font-size: 0.82rem; }
   color: rgba(255,255,255,0.7);
   line-height: 1.6;
 }
-.life-skills-grid .life-skill-card:last-child {
-  grid-column: 1 / -1;
-  max-width: 560px;
+.life-skills-grid.grid-2x2 {
+  grid-template-columns: repeat(2, 1fr);
 }
 
 /* --- HOCKEY OFFSHOOT SECTION --- */
