@@ -427,8 +427,8 @@ nav {
 
 /* --- FOOTER --- */
 footer {
-  background: var(--off-black);
-  color: rgba(255,255,255,0.5);
+  background: var(--deep-graphite);
+  color: rgba(255,255,255,0.6);
   padding: 40px 24px;
   text-align: center;
   font-size: 0.82rem;
@@ -439,7 +439,8 @@ footer nav {
   position: static;
   z-index: auto;
 }
-footer a { color: var(--lagoon-blue); text-decoration: none; }
+footer a { color: var(--pearl-white); text-decoration: none; transition: color 0.2s; }
+footer a:hover { color: var(--lagoon-blue); }
 footer .footer-nav { display: flex; justify-content: center; gap: 28px; margin-bottom: 20px; flex-wrap: wrap; }
 footer .footer-nav a { font-size: 0.82rem; }
 
