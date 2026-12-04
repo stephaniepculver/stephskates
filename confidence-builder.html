@@ -66,7 +66,7 @@
       list-style: none;
       margin-top: 32px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 20px;
     }
     .cb-audience-list li {
@@ -127,9 +127,18 @@
       color: #666;
       line-height: 1.6;
     }
+    .section-life-skills .life-skills-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .section-life-skills .life-skills-grid .life-skill-card:last-child {
+      grid-column: 1 / -1;
+      max-width: none;
+    }
     @media (max-width: 720px) {
       .cb-path-block { grid-template-columns: 1fr; }
       .cb-cred-grid { grid-template-columns: 1fr; }
+      .cb-audience-list { grid-template-columns: 1fr; }
+      .section-life-skills .life-skills-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -359,7 +368,7 @@
       <h2>Common questions</h2>
       <div class="faq-item">
         <h3>What age does the Confidence Builder start?</h3>
-        <p>The program is for youth skaters who have completed a Learn to Skate program — typically ages 5 and up. The right starting point is when your skater can skate independently and is ready for 1-on-1 coaching.</p>
+        <p>The program is for youth skaters who have completed a Learn to Skate program. The right starting point is when your skater can skate independently and is ready for 1-on-1 coaching.</p>
       </div>
       <div class="faq-item">
         <h3>Does my skater need to choose figure skating or hockey right away?</h3>
@@ -392,7 +401,7 @@
         <a href="/figureskating/apply.html" class="btn-primary">Apply — Figure Skating</a>
         <a href="/apply.html" class="btn-ghost">Apply — Hockey</a>
       </div>
-      <p class="form-note">Twin Cities area. All levels welcome. Ages 5 and up.</p>
+      <p class="form-note">Twin Cities area. All levels welcome.</p>
     </div>
   </section>
 
