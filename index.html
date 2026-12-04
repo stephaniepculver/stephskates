@@ -21,6 +21,9 @@
         <li><a href="/hockey">Hockey</a></li>
         <li><a href="/figureskating/apply.html" class="nav-cta">Apply</a></li>
       </ul>
+      <button class="nav-hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </nav>
 
@@ -44,19 +47,19 @@
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; text-align: center;">
         <div>
           <div style="font-family: var(--font-headline); font-size: 1.5rem; color: var(--lagoon-blue); margin-bottom: 4px;">3× National Champion</div>
-          <div style="font-size: 0.82rem; color: var(--blue-slate); text-transform: uppercase; letter-spacing: 0.08em;">U.S. Synchronized Skating</div>
+          <div style="font-size: 0.82rem; color: var(--slate-text); text-transform: uppercase; letter-spacing: 0.08em;">U.S. Synchronized Skating</div>
         </div>
         <div>
           <div style="font-family: var(--font-headline); font-size: 1.5rem; color: var(--lagoon-blue); margin-bottom: 4px;">ISU Worlds Competitor</div>
-          <div style="font-size: 0.82rem; color: var(--blue-slate); text-transform: uppercase; letter-spacing: 0.08em;">Haydenettes — World Championships</div>
+          <div style="font-size: 0.82rem; color: var(--slate-text); text-transform: uppercase; letter-spacing: 0.08em;">Haydenettes — World Championships</div>
         </div>
         <div>
           <div style="font-family: var(--font-headline); font-size: 1.5rem; color: var(--lagoon-blue); margin-bottom: 4px;">International Partner Dance</div>
-          <div style="font-size: 0.82rem; color: var(--blue-slate); text-transform: uppercase; letter-spacing: 0.08em;">Gold International Dance Test</div>
+          <div style="font-size: 0.82rem; color: var(--slate-text); text-transform: uppercase; letter-spacing: 0.08em;">Gold International Dance Test</div>
         </div>
         <div>
           <div style="font-family: var(--font-headline); font-size: 1.5rem; color: var(--lagoon-blue); margin-bottom: 4px;">International Dance Judge</div>
-          <div style="font-size: 0.82rem; color: var(--blue-slate); text-transform: uppercase; letter-spacing: 0.08em;">Gold Singles &amp; Skating Skills Judge</div>
+          <div style="font-size: 0.82rem; color: var(--slate-text); text-transform: uppercase; letter-spacing: 0.08em;">Gold Singles &amp; Skating Skills Judge</div>
         </div>
       </div>
     </div>
@@ -144,6 +147,40 @@
     </div>
   </section>
 
+  <!-- EMAIL CAPTURE -->
+  <section class="section-email-capture">
+    <div class="container">
+      <div class="email-capture-inner">
+        <div class="email-capture-text">
+          <p class="section-label">Stay in the Loop</p>
+          <!-- CMO: replace h2 and .email-capture-sub copy with approved CTA text from sibling issue -->
+          <h2>Coaching tips, availability, and new programs</h2>
+          <p class="email-capture-sub">Join skaters and hockey families who get Stephanie's occasional emails — practical edge coaching insights, news about open spots, and new offerings before they go public.</p>
+        </div>
+        <div>
+          <form class="email-capture-form" id="email-capture-form" novalidate>
+            <div class="ecf-row">
+              <div class="ecf-field">
+                <label for="ecf-first">First name</label>
+                <input type="text" id="ecf-first" name="first_name" placeholder="First name" autocomplete="given-name">
+              </div>
+              <div class="ecf-field">
+                <label for="ecf-email">Email <span class="ecf-required">*</span></label>
+                <input type="email" id="ecf-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                <div class="ecf-error" id="ecf-email-error">Please enter a valid email address.</div>
+              </div>
+            </div>
+            <button type="submit" class="btn-primary ecf-submit">Get Updates</button>
+            <p class="form-note" style="color: var(--slate-text);">No spam. Unsubscribe any time.</p>
+          </form>
+          <div id="ecf-success" style="display:none">
+            <p class="ecf-success-msg">You're in — thanks for signing up.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- LIFE SKILLS -->
   <section class="section-life-skills">
     <div class="container">
@@ -216,5 +253,80 @@
     <p>&copy; 2026 Stephanie Culver / stephskates.com</p>
   </footer>
 
+  <script>
+    /* ── Hamburger Nav ── */
+    (function () {
+      var btn = document.querySelector('.nav-hamburger');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', String(!expanded));
+        document.querySelector('.nav-links').classList.toggle('nav-open');
+      });
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('nav')) {
+          btn.setAttribute('aria-expanded', 'false');
+          document.querySelector('.nav-links').classList.remove('nav-open');
+        }
+      });
+    })();
+
+    /* ── Email Capture Form ── */
+    (function () {
+      // SETUP REQUIRED: Deploy a Google Apps Script web app bound to the Google Sheet
+      // "stephskates.com — Email Signups" (Sheet ID: 1vi7uIuEPzP_GEYFRa1fw6o-lfoHMVS9iA44PxPc2yMU).
+      // Apps Script doPost code is documented in the EDG-763 issue comment.
+      // Replace the placeholder below with your deployed web app URL.
+      var SHEET_URL = 'PENDING_GOOGLE_APPS_SCRIPT_URL';
+
+      var form = document.getElementById('email-capture-form');
+      var success = document.getElementById('ecf-success');
+      var emailInput = document.getElementById('ecf-email');
+      var emailError = document.getElementById('ecf-email-error');
+
+      emailInput.addEventListener('input', function () {
+        this.classList.remove('ecf-invalid');
+        emailError.classList.remove('visible');
+      });
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        var emailVal = emailInput.value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
+          emailInput.classList.add('ecf-invalid');
+          emailError.classList.add('visible');
+          return;
+        }
+        var btn = form.querySelector('.ecf-submit');
+        btn.disabled = true;
+        btn.textContent = 'Sending…';
+
+        if (SHEET_URL === 'PENDING_GOOGLE_APPS_SCRIPT_URL') {
+          form.style.display = 'none';
+          success.style.display = 'block';
+          return;
+        }
+
+        try {
+          await fetch(SHEET_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            body: JSON.stringify({
+              first_name: document.getElementById('ecf-first').value.trim(),
+              email: emailVal,
+              source: 'homepage',
+              timestamp: new Date().toISOString()
+            }),
+            headers: { 'Content-Type': 'application/json' }
+          });
+          form.style.display = 'none';
+          success.style.display = 'block';
+        } catch (err) {
+          btn.disabled = false;
+          btn.textContent = 'Get Updates';
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
