@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Confidence Builder — Youth Figure Skating &amp; Hockey Program | Steph Skates</title>
+  <meta name="description" content="A private coaching program for youth skaters completing Learn to Skate. Build confidence, discipline, and life skills through figure skating or hockey with 3× National Champion Stephanie Culver — Twin Cities, MN." />
+  <link rel="canonical" href="https://stephskates.com/confidence-builder.html" />
+  <link rel="stylesheet" href="css/sport-pages.css" />
+  <style>
+    .cb-what-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+      margin-top: 40px;
+    }
+    .cb-what-card {
+      background: var(--white);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 28px 24px;
+    }
+    .cb-what-card-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--lagoon-blue);
+      margin-bottom: 10px;
+    }
+    .cb-what-card h3 {
+      font-family: var(--font-headline);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--deep-graphite);
+      margin-bottom: 10px;
+    }
+    .cb-what-card p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.65;
+    }
+    .cb-path-block {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      margin-top: 40px;
+    }
+    .cb-path {
+      border-top: 3px solid var(--lagoon-blue);
+      padding-top: 20px;
+    }
+    .cb-path h3 {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--deep-graphite);
+      margin-bottom: 8px;
+    }
+    .cb-path p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.65;
+    }
+    .cb-audience-list {
+      list-style: none;
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .cb-audience-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: var(--deep-graphite);
+      line-height: 1.6;
+    }
+    .cb-audience-list li::before {
+      content: "→";
+      color: var(--lagoon-blue);
+      font-weight: 600;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .cb-cred-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .cb-cred-item {
+      border-top: 2px solid var(--lagoon-blue);
+      padding-top: 16px;
+    }
+    .cb-cred-item-name {
+      font-family: var(--font-headline);
+      font-size: 1.3rem;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .cb-cred-item-sub {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.5);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .cb-includes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 36px;
+    }
+    .cb-include-item {
+      border-top: 2px solid var(--lagoon-blue);
+      padding-top: 16px;
+    }
+    .cb-include-item h3 {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--deep-graphite);
+      margin-bottom: 6px;
+    }
+    .cb-include-item p {
+      font-size: 0.88rem;
+      color: #666;
+      line-height: 1.6;
+    }
+    @media (max-width: 720px) {
+      .cb-path-block { grid-template-columns: 1fr; }
+      .cb-cred-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-wordmark">STEPHSKATES</a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/figureskating">Figure Skating</a></li>
+        <li><a href="/hockey">Hockey</a></li>
+        <li><a href="/figureskating/apply.html" class="nav-cta">Apply</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <p class="hero-eyebrow">For Emerging Skaters — Figure Skating &amp; Hockey</p>
+      <h1>The Confidence Builder</h1>
+      <p class="hero-sub">
+        A private coaching program for youth skaters completing Learn to Skate.
+        Building real confidence, real technique, and the foundation — in figure skating or hockey —
+        that lasts far beyond the ice.
+      </p>
+      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+        <a href="/figureskating/apply.html" class="btn-primary">Apply — Figure Skating</a>
+        <a href="/apply.html" class="btn-ghost">Apply — Hockey</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT IS IT -->
+  <section style="padding: var(--section-pad); background: var(--white);">
+    <div class="container">
+      <p class="section-label">The Program</p>
+      <h2 style="font-family: var(--font-headline); font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 400; color: var(--deep-graphite); margin-bottom: 20px;">
+        What Learn to Skate does not finish, this program does.
+      </h2>
+      <p style="font-size: 1.1rem; color: var(--blue-slate); max-width: 700px; line-height: 1.7;">
+        Learn to Skate gives young skaters their first foundation. The Confidence Builder builds on it —
+        with private 1-on-1 coaching that fills the gaps, deepens technique, and sets your skater on a
+        clear path in figure skating or hockey. No group progressions. No one-size-fits-all curriculum.
+        Systematic, edge-first work built around what your skater actually needs.
+      </p>
+      <div class="cb-what-grid">
+        <div class="cb-what-card">
+          <div class="cb-what-card-label">Foundation</div>
+          <h3>Seeing yourself as an athlete</h3>
+          <p>The first shift that matters isn't a jump or a spin — it's how your skater sees themselves. We start by taking stock of what they already know, naming it, and building on it. Every session, they set their own goal and assess their own progress. That's not just a technique. That's how athletes think.</p>
+        </div>
+        <div class="cb-what-card">
+          <div class="cb-what-card-label">Confidence</div>
+          <h3>Built from the inside out</h3>
+          <p>Each lesson begins with a goal the skater names — and ends with them deciding if they achieved it. Skill journals, challenge ladders that break scary elements into small wins, and a private tracker of unlocked skills turn progress into something the skater owns. Confidence built this way does not depend on a test result or an audience. It stays.</p>
+        </div>
+        <div class="cb-what-card">
+          <div class="cb-what-card-label">Discipline</div>
+          <h3>The work habits that transfer</h3>
+          <p>Landing a new skill requires repetition, patience, and tolerating frustration. Skaters who learn that cycle on ice carry it into school, sport, and eventually their careers. The discipline is part of the program.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT'S INCLUDED -->
+  <section style="padding: var(--section-pad); background: var(--pearl-white);">
+    <div class="container">
+      <p class="section-label">What's Included</p>
+      <h2 style="font-family: var(--font-headline); font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 400; color: var(--deep-graphite); margin-bottom: 20px;">
+        A complete 8–12 week package.
+      </h2>
+      <p style="font-size: 1rem; color: var(--blue-slate); max-width: 640px; line-height: 1.65;">
+        The Confidence Builder is a structured commitment, not an open-ended lesson series.
+        That intentional window is long enough for real skill changes to become habits, and short
+        enough that the before-and-after progress is unmistakable.
+      </p>
+      <div class="cb-includes-grid">
+        <div class="cb-include-item">
+          <h3>Private 1-on-1 Lessons</h3>
+          <p>Weekly lessons with Stephanie — no group progressions, no shared ice time. Every session is built around what your skater actually needs.</p>
+        </div>
+        <div class="cb-include-item">
+          <h3>Personalized Practice Plan</h3>
+          <p>A written practice guide updated each session so your skater knows exactly what to work on between lessons — building the self-direction that extends beyond the rink.</p>
+        </div>
+        <div class="cb-include-item">
+          <h3>Progress Recordings</h3>
+          <p>Short video clips capturing real skill improvements throughout the program. Recorded with parental consent — your skater gets to see their own growth, in their own words.</p>
+        </div>
+        <div class="cb-include-item">
+          <h3>Shared to Your Platform</h3>
+          <p>With your permission, Stephanie shares selected clips to the platform of your choice — so the people in your skater's life can see the work, not just hear about it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TWO PATHS -->
+  <section style="padding: var(--section-pad); background: var(--white);">
+    <div class="container">
+      <p class="section-label">Your Skater's Path</p>
+      <h2 style="font-family: var(--font-headline); font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 400; color: var(--deep-graphite); margin-bottom: 12px;">
+        One program. Two directions.
+      </h2>
+      <p style="font-size: 1rem; color: var(--blue-slate); max-width: 640px; line-height: 1.65;">
+        The Confidence Builder covers both figure skating and hockey emerging skaters.
+        The edge work is the same. The direction is yours to choose.
+      </p>
+      <div class="cb-path-block">
+        <div class="cb-path">
+          <h3>Figure Skating Path</h3>
+          <p>Building toward USFS or ISI testing, freestyle fundamentals, spins, and jumps. Skaters who come through the Confidence Builder have solid mechanics before they ever start jump training — which makes everything that follows faster and cleaner.</p>
+          <p style="margin-top: 12px;"><a href="/figureskating" style="color: var(--lagoon-blue); font-weight: 600; font-size: 0.9rem; text-decoration: none;">Figure skating programs →</a></p>
+        </div>
+        <div class="cb-path">
+          <h3>Hockey Path</h3>
+          <p>Building toward competitive hockey play — stride mechanics, tight turns, edge control, and crossover efficiency. The same edge mechanics that produce elite figure skaters produce the hockey players scouts actually notice.</p>
+          <p style="margin-top: 12px;"><a href="/hockey" style="color: var(--lagoon-blue); font-weight: 600; font-size: 0.9rem; text-decoration: none;">Hockey coaching programs →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO IT'S FOR -->
+  <section style="padding: var(--section-pad); background: var(--pearl-white);">
+    <div class="container">
+      <p class="section-label">Who This Is For</p>
+      <h2 style="font-family: var(--font-headline); font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 400; color: var(--deep-graphite); margin-bottom: 20px;">
+        Right for your skater if...
+      </h2>
+      <ul class="cb-audience-list">
+        <li>They've completed Learn to Skate and are ready for private instruction</li>
+        <li>You want them building real technique, not just passing through group progressions</li>
+        <li>They're interested in figure skating — or competitive hockey — and you want them to start right</li>
+        <li>Confidence on the ice is something they're still working on</li>
+        <li>You want coaching that also builds discipline, focus, and work ethic — not just skating skills</li>
+        <li>You're in the Twin Cities and want 1-on-1 access to a coach with real competitive depth</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- LIFE SKILLS -->
+  <section class="section-life-skills">
+    <div class="container">
+      <h2>Skating builds more than better skaters.</h2>
+      <p class="lead">
+        The discipline, focus, and resilience that skating demands don't stay on the ice.
+        Learning to rebuild a skill from scratch, to repeat something hundreds of times until it's right,
+        to perform under pressure — these are habits that last a lifetime. Stephanie coaches emerging skaters
+        with the same intentionality she brings to competitive athletes, because the skills transfer.
+      </p>
+      <div class="life-skills-grid">
+        <div class="life-skill-card">
+          <h3>Discipline Under Pressure</h3>
+          <p>Performing cleanly when it counts is a learnable skill. Skaters who train it on the ice carry it everywhere.</p>
+        </div>
+        <div class="life-skill-card">
+          <h3>"Not Yet" Thinking</h3>
+          <p>"I can't do this" is a closed door. "I can't do this yet" keeps it open. Skaters who learn to hold challenges as temporary — not permanent — carry that resilience into classrooms, teams, and everything that comes after the rink.</p>
+        </div>
+        <div class="life-skill-card">
+          <h3>Precision as a Habit</h3>
+          <p>An edge is either right or it isn't. Skating builds the kind of attention to detail that shows up in everything a person does later.</p>
+        </div>
+        <div class="life-skill-card">
+          <h3>Work Ethic That Compounds</h3>
+          <p>The habits built in a skating practice don't disappear when skaters grow up. They compound — which is why starting right matters.</p>
+        </div>
+        <div class="life-skill-card">
+          <h3>Confidence That Is Earned</h3>
+          <p>Confidence built on a real skill — on an edge that works, a crossover that generates speed — is different from confidence given. It stays. That is the whole point of this program.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COACH CREDENTIALS -->
+  <section style="padding: var(--section-pad); background: var(--deep-graphite); color: var(--white);">
+    <div class="container">
+      <div class="credentials-inner">
+        <div>
+          <p class="section-label" style="color: var(--lagoon-blue);">Your Coach</p>
+          <h2 style="font-family: var(--font-headline); font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 400; color: var(--white); margin-bottom: 20px; line-height: 1.2;">
+            Stephanie Culver — 3&times; U.S. National Champion
+          </h2>
+          <p style="font-size: 1rem; color: rgba(255,255,255,0.72); line-height: 1.7; margin-bottom: 16px;">
+            Stephanie spent 15 years competing at the elite level — 3&times; U.S. Synchronized Skating National
+            Champion, ISU World Championships competitor with the Haydenettes, and one of the rare coaches who
+            has completed the full international partnered dance test.
+          </p>
+          <p style="font-size: 1rem; color: rgba(255,255,255,0.72); line-height: 1.7; margin-bottom: 24px;">
+            Since 2018, she has also served as a USFS Test Judge — which means she doesn't just coach skating;
+            she evaluates it the way judges do. That assessment lens comes directly into every lesson.
+          </p>
+          <a href="/about.html" style="color: var(--lagoon-blue); font-weight: 600; font-size: 0.9rem; text-decoration: none; letter-spacing: 0.02em;">Full biography →</a>
+        </div>
+        <div class="cb-cred-grid">
+          <div class="cb-cred-item">
+            <div class="cb-cred-item-name">3&times; National Champion</div>
+            <div class="cb-cred-item-sub">U.S. Synchronized Skating</div>
+          </div>
+          <div class="cb-cred-item">
+            <div class="cb-cred-item-name">ISU World Championships</div>
+            <div class="cb-cred-item-sub">Haydenettes</div>
+          </div>
+          <div class="cb-cred-item">
+            <div class="cb-cred-item-name">USFS Test Judge</div>
+            <div class="cb-cred-item-sub">Since 2018</div>
+          </div>
+          <div class="cb-cred-item">
+            <div class="cb-cred-item-name">Partner Dance — Top 0.013%</div>
+            <div class="cb-cred-item-sub">Full International Test</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-faq">
+    <div class="container">
+      <h2>Common questions</h2>
+      <div class="faq-item">
+        <h3>What age does the Confidence Builder start?</h3>
+        <p>The program is for youth skaters who have completed a Learn to Skate program — typically ages 5 and up. The right starting point is when your skater can skate independently and is ready for 1-on-1 coaching.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does my skater need to choose figure skating or hockey right away?</h3>
+        <p>No. The foundational edge work is the same regardless of which direction your skater goes. Many skaters use the Confidence Builder to develop their foundations and then decide — or do both. The program is designed to open options, not close them.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is the commitment?</h3>
+        <p>The Confidence Builder is an 8–12 week package — weekly private lessons plus a practice plan, progress recordings, and optional video sharing. That window is intentional: long enough for real skill changes to become habits, short enough that the before-and-after is unmistakable. Package start date and schedule are confirmed after Stephanie reviews your application.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Where are lessons held?</h3>
+        <p>Stephanie coaches at rinks in St. Paul, St. Louis Park, and Minnetonka throughout the week. Location details are confirmed after the application review.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How does this connect to the rest of Stephanie's programs?</h3>
+        <p>The Confidence Builder is the starting point. Skaters who want to continue develop into private lessons, test prep (USFS or ISI), and — for hockey players — the full edge coaching progression for competitive play. There's a clear path forward from here.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-cta" id="apply">
+    <div class="container">
+      <h2>Get started — figure skating or hockey</h2>
+      <p>
+        Apply to begin the Confidence Builder program. Stephanie reviews every application within 48 hours.
+        No commitment required — just a first step.
+      </p>
+      <div class="cta-actions">
+        <a href="/figureskating/apply.html" class="btn-primary">Apply — Figure Skating</a>
+        <a href="/apply.html" class="btn-ghost">Apply — Hockey</a>
+      </div>
+      <p class="form-note">Twin Cities area. All levels welcome. Ages 5 and up.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <nav class="footer-nav">
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/figureskating">Figure Skating</a>
+      <a href="/hockey">Hockey</a>
+      <a href="/figureskating/apply.html">Apply</a>
+    </nav>
+    <p>&copy; 2026 Stephanie Culver / stephskates.com</p>
+  </footer>
+
+</body>
+</html>
