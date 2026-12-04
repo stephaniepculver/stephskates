@@ -66,6 +66,7 @@ nav {
   color: var(--deep-graphite);
   text-decoration: none;
 }
+.nav-wordmark span { color: var(--lagoon-blue); }
 .nav-links { display: flex; gap: 32px; list-style: none; }
 .nav-links a {
   font-family: var(--font-body);
