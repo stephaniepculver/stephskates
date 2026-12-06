@@ -153,7 +153,7 @@
 <body>
 
   <!-- NAV -->
-  <nav>
+  <nav class="site-nav">
     <div class="nav-inner">
       <a href="/" class="nav-wordmark">Steph<span>Skates</span></a>
       <ul class="nav-links">
@@ -173,7 +173,7 @@
   <section class="hero">
     <div class="container">
       <p class="hero-eyebrow">Figure Skating Coaching — All Levels</p>
-      <h1>Coaching edges and athletes<br>for high performance<br>in <em>life.</em></h1>
+      <h1>Coaching edges and athletes<br>for high performance<br>on the ice.</h1>
       <p class="hero-sub">
         Private lessons, test prep, tryout prep, ice dance, and confidence builders
         for emerging skaters. USFS and ISI, all levels — with a focus on power, extension, and edges that
@@ -202,6 +202,44 @@
         <div>
           <div style="font-family: var(--font-headline); font-size: 1.5rem; color: var(--lagoon-blue); margin-bottom: 4px;">International Dance Judge</div>
           <div style="font-size: 0.82rem; color: var(--slate-text); text-transform: uppercase; letter-spacing: 0.08em;">Gold Singles &amp; Skating Skills Judge</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUDIENCE SPLIT -->
+  <section style="padding: 56px 24px; background: var(--white);">
+    <div class="container">
+      <p class="section-label">Who This Is For</p>
+      <h2 style="font-family: var(--font-headline); font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 400; color: var(--deep-graphite); margin-bottom: 36px;">Two clear paths. Find yours.</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px;">
+        <div style="background: var(--pearl-white); border: 2px solid var(--border-subtle); border-radius: 8px; padding: 36px 32px;">
+          <p style="font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lagoon-blue); margin-bottom: 12px;">Recreational &amp; Learn-to-Skate</p>
+          <h3 style="font-family: var(--font-headline); font-size: 1.5rem; font-weight: 600; color: var(--deep-graphite); margin-bottom: 14px;">You're here to love skating.</h3>
+          <p style="font-size: 0.95rem; color: #555; line-height: 1.7; margin-bottom: 24px;">
+            New skaters, emerging competitors, and adults building their first real edge foundation.
+            Lessons focused on confidence, technique, and genuine progress — no prior experience required.
+          </p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 28px; padding: 0;">
+            <li style="font-size: 0.9rem; color: #555; display: flex; gap: 10px; align-items: flex-start;"><span style="color: var(--lagoon-blue); font-weight: 700;">→</span> Private beginner lessons</li>
+            <li style="font-size: 0.9rem; color: #555; display: flex; gap: 10px; align-items: flex-start;"><span style="color: var(--lagoon-blue); font-weight: 700;">→</span> Confidence builders for all ages</li>
+            <li style="font-size: 0.9rem; color: #555; display: flex; gap: 10px; align-items: flex-start;"><span style="color: var(--lagoon-blue); font-weight: 700;">→</span> USFS and ISI test prep</li>
+          </ul>
+          <a href="/figureskating/apply.html" class="btn-ghost" style="font-size: 0.82rem; padding: 10px 24px;">Apply for lessons</a>
+        </div>
+        <div style="background: var(--deep-graphite); border: 2px solid var(--deep-graphite); border-radius: 8px; padding: 36px 32px;">
+          <p style="font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lagoon-blue); margin-bottom: 12px;">Varsity-Track &amp; Scholarship-Focused</p>
+          <h3 style="font-family: var(--font-headline); font-size: 1.5rem; font-weight: 600; color: var(--white); margin-bottom: 14px;">You're here to compete at the next level.</h3>
+          <p style="font-size: 0.95rem; color: rgba(255,255,255,0.75); line-height: 1.7; margin-bottom: 24px;">
+            Serious competitors targeting tryouts, test advancements, collegiate programs, or elite team placement.
+            Stephanie works with athletes whose goals are measurable and whose timeline has real stakes.
+          </p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 28px; padding: 0;">
+            <li style="font-size: 0.9rem; color: rgba(255,255,255,0.8); display: flex; gap: 10px; align-items: flex-start;"><span style="color: var(--lagoon-blue); font-weight: 700;">→</span> Tryout and competition prep</li>
+            <li style="font-size: 0.9rem; color: rgba(255,255,255,0.8); display: flex; gap: 10px; align-items: flex-start;"><span style="color: var(--lagoon-blue); font-weight: 700;">→</span> Advanced edge mechanics and IJS prep</li>
+            <li style="font-size: 0.9rem; color: rgba(255,255,255,0.8); display: flex; gap: 10px; align-items: flex-start;"><span style="color: var(--lagoon-blue); font-weight: 700;">→</span> Scholarship-track athlete development</li>
+          </ul>
+          <a href="/figureskating/apply.html" class="btn-primary" style="font-size: 0.82rem; padding: 10px 24px;">Apply for competitive coaching</a>
         </div>
       </div>
     </div>
@@ -333,14 +371,10 @@
         to perform under pressure — these are habits that last. Stephanie coaches emerging skaters
         with the same intentionality she brings to competitive athletes, because the skills transfer.
       </p>
-      <div class="life-skills-grid">
+      <div class="life-skills-grid" style="grid-template-columns: repeat(2, 1fr);">
         <div class="life-skill-card">
           <h3>Discipline Under Pressure</h3>
           <p>Performing cleanly when it counts is a learnable skill. Skaters who train it on the ice carry it everywhere.</p>
-        </div>
-        <div class="life-skill-card">
-          <h3>Tolerating Failure to Improve</h3>
-          <p>Landing an axel requires falling first — many times. Learning to try hard things and get up is the real curriculum.</p>
         </div>
         <div class="life-skill-card">
           <h3>Precision as a Habit</h3>
